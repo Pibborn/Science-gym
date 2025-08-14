@@ -8,6 +8,7 @@ from sciencegym.config.config_pysr import ConfigPySR
 from sciencegym.config.config_rl_agent import ConfigRLAgent
 from sciencegym.config.config_sirv import ConfigSIRV
 from sciencegym.config.config_syntax_tree import ConfigSyntaxTree
+from sciencegym.utils.utils import get_git_version
 
 
 def parse_arguments():
@@ -35,4 +36,5 @@ def parse_arguments():
     else:
         raise Exception(f'Unknown simulation type: {pre_args.simulation}')
     args = parser.parse_args()
+    args.git_version = get_git_version()
     return args

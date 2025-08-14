@@ -1,4 +1,5 @@
 import json
+import subprocess
 from pathlib import Path
 import numpy as np
 
@@ -34,3 +35,13 @@ def get_exsisting_csv_path(args):
     if not csv_file.exists():
         raise FileExistsError(f"File {csv_file} does not exist")
     return csv_file
+
+def get_git_version():
+    try:
+        # Run the git command to get the version
+        result = subprocess.run(['git', '--version'], capture_output=True, text=True, check=True)
+        return result.stdout.strip()  # Return the output (version) without extra whitespace
+    except subprocess.CalledProcessError:
+        return "Git is not installed or the command failed."
+    except FileNotFoundError:
+        return "Git is not installed."
