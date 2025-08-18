@@ -131,7 +131,7 @@ def main():
 
     args.result_dir = (args.root_dir / args.result_dir / args.exp_name
                        / args.simulation / args.rl_agent / args.equation_discoverer
-                       / args.context / f"seed_{args.seed}"
+                       / args.context / f"noise_{args.noise_scale}" /f"seed_{args.seed}"
                        / f"{datetime.now().strftime('%Y_%b_%d_%H_%M')}")
     save_arguments(args)
     print(f"\n=== Training {args.simulation} (context={args.context}) ===")
