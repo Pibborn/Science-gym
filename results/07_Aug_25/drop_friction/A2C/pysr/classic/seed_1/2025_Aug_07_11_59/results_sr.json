@@ -1,0 +1,75 @@
+{
+    "overview": {
+        "time_rl": 4.00846004486084,
+        "time_sr": 67.2479338645935,
+        "#_record_dict": {
+            "#_records_saved": 3884,
+            "#_possible_states": 5500,
+            "SuccessRate": 0.7061818181818181,
+            "avg_reward": 2.9311704635620117
+        },
+        "done": true
+    },
+    "y, ['drop_length', 'adv', 'rec', 'avg_vel', 'width']": {
+        "0": {
+            "target": "y",
+            "equation": "width",
+            "complexity": 0,
+            "evaluation": {
+                "MSE": 1.5205245256904013e-05,
+                "MAE": 0.0038984870531863706,
+                "RMAE": 168.49427872291866
+            },
+            "gt_mse": null,
+            "pysr_score": 0.0
+        },
+        "1": {
+            "target": "y",
+            "equation": "avg_vel*width",
+            "complexity": 1,
+            "evaluation": {
+                "MSE": 8.066083817326542e-10,
+                "MAE": 1.9301121876510078e-05,
+                "RMAE": 0.8342027470548177
+            },
+            "gt_mse": null,
+            "pysr_score": 4.922156417883969
+        },
+        "2": {
+            "target": "y",
+            "equation": "9.81130140000000e-5",
+            "complexity": 0,
+            "evaluation": {
+                "MSE": 5.353303609606359e-10,
+                "MAE": 1.9000058108324197e-05,
+                "RMAE": 0.8211906421592474
+            },
+            "gt_mse": null,
+            "pysr_score": 0.20497714125616084
+        },
+        "3": {
+            "target": "y",
+            "equation": "avg_vel*(-avg_vel*avg_vel + drop_length)",
+            "complexity": 3,
+            "evaluation": {
+                "MSE": 2.383807857922017e-10,
+                "MAE": 1.0070528931625185e-05,
+                "RMAE": 0.43525256991826966
+            },
+            "gt_mse": null,
+            "pysr_score": 0.4045072722679079
+        },
+        "4": {
+            "target": "y",
+            "equation": "drop_length*drop_length/0.22608554",
+            "complexity": 2,
+            "evaluation": {
+                "MSE": 2.0612210500593073e-10,
+                "MAE": 1.1402495608339206e-05,
+                "RMAE": 0.4928207396759346
+            },
+            "gt_mse": null,
+            "pysr_score": 0.0727003659510612
+        }
+    }
+}

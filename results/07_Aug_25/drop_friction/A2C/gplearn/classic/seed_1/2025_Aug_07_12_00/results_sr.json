@@ -1,0 +1,27 @@
+{
+    "overview": {
+        "time_rl": 3.9350078105926514,
+        "time_sr": 5.201708555221558,
+        "#_record_dict": {
+            "#_records_saved": 3940,
+            "#_possible_states": 5500,
+            "SuccessRate": 0.7163636363636363,
+            "avg_reward": 3.0854766368865967
+        },
+        "done": true
+    },
+    "y, ['drop_length', 'adv', 'rec', 'avg_vel', 'width']": {
+        "1": {
+            "target": "y",
+            "equation": " ( width ) ",
+            "complexity": 0,
+            "evaluation": {
+                "MSE": 1.5197643983750132e-05,
+                "MAE": 0.0038974980397785386,
+                "RMAE": 169.86659483984937
+            },
+            "gt_mse": null,
+            "gp_score": 0.013896683470722693
+        }
+    }
+}
