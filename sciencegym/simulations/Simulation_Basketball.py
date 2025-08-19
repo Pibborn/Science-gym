@@ -202,7 +202,7 @@ class Sim_Basketball(EnvironmentInterface):
         if self.context == 0:
             return r
         elif self.context == 1:
-            return r + np.random.normal(1, 3)
+            return r + np.random.normal(1, 1)
         elif self.context == 2:
             return r >= 99
 

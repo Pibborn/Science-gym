@@ -9,5 +9,6 @@ class Problem_Lagrange(ProblemInterface):
 
     def solution(self):
         return [Equation('3**(1/2) / 2 * distance_b1_b2'), Equation('distance_b1_b2 / 2 - d')]
+        #                           Ly                                          Lx
 
     

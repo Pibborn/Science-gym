@@ -190,7 +190,7 @@ class Sim_Brachistochrone(SimulationInterface):
         if self.context == 0:
             reward = reward
         if self.context == 1:
-            reward = reward + np.random.normal(0, 3)
+            reward = reward + np.random.normal(0, 1)
         if self.context == 2:
             reward = reward * np.random.binomial(1, 0.1)
 
