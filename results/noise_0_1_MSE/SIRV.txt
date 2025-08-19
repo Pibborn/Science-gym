@@ -1,0 +1,32 @@
+
+=== Training SIRV (context=1) ===
+Training RL agent...
+Evaluating...
+Saved 10656 successful trajectories to results/SIRV_ctx1/successful_states.csv
+Opening results/SIRV_ctx1/successful_states.csv
+===Regressing for vaccinated===
+Data sample:
+   susceptible  infected  ...  transmission_rate  recovery_rate
+0     0.495804    0.0001  ...           0.327259       0.163515
+1     0.340121    0.0001  ...           0.059245       0.020203
+2     0.788637    0.0001  ...           0.036198       0.030164
+3     0.142587    0.0001  ...           0.091234       0.013612
+4     0.811414    0.0001  ...           0.358432       0.291372
+
+[5 rows x 6 columns]
+Equation: transmission_rate, Score: 0.16122017803430408, Equality: False
+Equation: 0.446239230000000, Score: 0.06832943893147479, Equality: False
+Equation: 0.5555524 - recovery_rate, Score: 0.05148519241598675, Equality: False
+Equation: -recovery_rate + transmission_rate + 0.36020473, Score: 0.0482818434052536, Equality: False
+Equation: -2*recovery_rate + transmission_rate + 0.4694928, Score: 0.02956590758401881, Equality: False
+Expected result: -recovery_rate/transmission_rate + 1
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Complexity  Loss       Score      Equation
+1           1.629e-01  1.594e+01  y = transmission_rate
+3           6.546e-02  4.558e-01  y = 0.44624
+5           4.787e-02  1.564e-01  y = 0.55555 - recovery_rate
+7           4.614e-02  1.847e-02  y = (transmission_rate - recovery_rate) - -0.3602
+9           2.668e-02  2.738e-01  y = (0.46949 - recovery_rate) - (recovery_rate - transmiss...
+                                      ion_rate)
+───────────────────────────────────────────────────────────────────────────────────────────────────
+  - outputs/20250819_160923_8rlYa9/hall_of_fame.csv
