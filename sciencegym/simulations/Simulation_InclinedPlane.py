@@ -436,7 +436,7 @@ class Sim_InclinedPlane(SimulationInterface):
             return self.rescaleState(), reward, done, info
         
         if self.context == 1:
-            reward = reward + np.random.normal(0, 0.5)
+            reward = reward + np.random.normal(0, 0.15)
         if self.context == 2:
             reward = (reward >= 0.99) * reward
         return self.state, reward, done, info

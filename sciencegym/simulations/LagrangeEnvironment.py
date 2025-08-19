@@ -109,7 +109,7 @@ class LagrangeEnv(Env):
         if self.context == 0:
             return np.exp(-difference * 10 / self.distance)
         if self.context == 1:
-            return np.exp(-difference * 10 / self.distance) + np.random.normal(0, 1)
+            return np.exp(-difference * 10 / self.distance) + np.random.normal(0, 0.3)
         if self.context == 2:
             return np.exp(-difference * 10 / self.distance) * np.random.binomial(1, 0.1)
         else:
