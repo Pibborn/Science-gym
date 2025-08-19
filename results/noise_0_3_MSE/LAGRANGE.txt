@@ -1,0 +1,50 @@
+
+=== Training LAGRANGE (context=1) ===
+Training RL agent...
+Evaluating...
+Saved 2 successful trajectories to results/LAGRANGE_ctx1/successful_states.csv
+Opening results/LAGRANGE_ctx1/successful_states.csv
+===Regressing for bod_3_posX===
+Data sample:
+   body_1_mass  body_2_mass  distance_b1_b2  bod_3_posX  bod_3_posY         d
+0     0.966874     0.529938           0.715    0.485972    0.501422  0.253142
+1     0.955486     0.538663           0.719    0.486078    0.501925  0.259210
+Equation: d, Score: 0.13305457776506874, Equality: False
+Equation: d, Score: 0.023696168298952693, Equality: False
+Equation: 0.486024860000000, Score: 0.018205152883487855, Equality: False
+Equation: 0.486024860000000, Score: 0.1472305404037067, Equality: False   <--
+Equation: 0.486024830000000, Score: 0.018205160978410018, Equality: False
+Equation: 0.486024830000000, Score: 0.14723051738165188, Equality: False
+Equation: 0.017428625*d + 0.48156005, Score: 0.018204976100039752, Equality: False
+Equation: 0.017428625*d + 0.48156005, Score: 0.1472307480823466, Equality: False
+Expected result: Expected result : sqrt(3)*distance_b1_b2/2 or -d + distance_b1_b2/2
+===Regressing for bod_3_posY===
+Data sample:
+   body_1_mass  body_2_mass  distance_b1_b2  bod_3_posX  bod_3_posY         d
+0     0.966874     0.529938           0.715    0.485972    0.501422  0.253142
+1     0.955486     0.538663           0.719    0.486078    0.501925  0.259210
+Equation: distance_b1_b2, Score: 0.009227554184493173, Equality: False
+Equation: distance_b1_b2, Score: 0.37784294376686245, Equality: False
+Equation: 0.501673640000000, Score: 0.014227515796170511, Equality: False
+Equation: 0.501673640000000, Score: 0.15948432755051373, Equality: False
+Equation: 0.501673700000000, Score: 0.014227501484185178, Equality: False
+Equation: 0.501673700000000, Score: 0.15948437547248231, Equality: False
+Equation: 0.12560277*distance_b1_b2 + 0.41161647, Score: 0.014226704860878884, Equality: False
+Equation: 0.12560277*distance_b1_b2 + 0.41161647, Score: 0.1594854254997759, Equality: False
+Expected result: Expected result : sqrt(3)*distance_b1_b2/2 or -d + distance_b1_b2/2
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Complexity  Loss       Score      Equation
+1           5.284e-02  1.594e+01  y = d
+3           2.797e-09  7.787e+00  y = 0.48602
+7           2.794e-09  2.818e-04  y = (distance_b1_b2 - -0.48602) - distance_b1_b2
+9           0.000e+00  7.971e+00  y = 0.48156 - (d * -0.017429)
+───────────────────────────────────────────────────────────────────────────────────────────────────
+  - outputs/20250819_134155_FmgVFz/hall_of_fame.csv
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Complexity  Loss       Score      Equation
+1           4.637e-02  1.594e+01  y = distance_b1_b2
+3           6.313e-08  6.711e+00  y = 0.50167
+7           6.312e-08  5.928e-05  y = (distance_b1_b2 - -0.50167) - distance_b1_b2
+9           3.553e-15  7.778e+00  y = 0.41162 - (distance_b1_b2 * -0.1256)
+───────────────────────────────────────────────────────────────────────────────────────────────────
+  - outputs/20250819_134417_mb9QjW/hall_of_fame.csv

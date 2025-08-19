@@ -1,0 +1,32 @@
+
+=== Training BASKETBALL (context=1) ===
+Basketball: rendering off
+Training RL agent...
+Evaluating...
+Saved 19997 successful trajectories to results/BASKETBALL_ctx1/successful_states.csv
+Opening results/BASKETBALL_ctx1/successful_states_episodes.csv
+===Regressing for ball_y===
+Data sample:
+      ball_x    ball_y     angle  ...  episode  velocity_sin_angle        g
+0  17.805025  0.000000  1.119661  ...        0           14.438991 -9.80665
+1  17.921610  0.235201  1.119661  ...        0           14.438991 -9.80665
+2  18.038195  0.467678  1.119661  ...        0           14.438991 -9.80665
+3  18.154779  0.697432  1.119661  ...        0           14.438991 -9.80665
+4  18.271364  0.924461  1.119661  ...        0           14.438991 -9.80665
+
+[5 rows x 13 columns]
+Equation: time, Score: 319.8730307123312, Equality: False
+Equation: 7.33362440000000, Score: 176.273603146619, Equality: False
+Equation: 8.73531*time, Score: 118.81933273732008, Equality: False
+Equation: time*(9.917686 - time), Score: 119.69895169609758, Equality: False
+Equation: time*(-5.1313586*time + velocity_sin_angle), Score: 124.16711961514048, Equality: False
+Expected result: -0.5*g*time**2 + time*velocity*sin(angle)
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Complexity  Loss       Score      Equation
+1           5.104e+01  1.594e+01  y = time
+3           1.082e+01  7.755e-01  y = 7.3336
+5           1.754e+00  9.097e-01  y = time * 8.7353
+7           1.085e+00  2.401e-01  y = time * (9.9177 - time)
+9           3.280e-02  1.750e+00  y = time * (velocity_sin_angle - (time * 5.1314))
+───────────────────────────────────────────────────────────────────────────────────────────────────
+  - outputs/20250819_133432_08Kn6H/hall_of_fame.csv
