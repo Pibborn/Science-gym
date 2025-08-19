@@ -727,7 +727,7 @@ class ScaleDraw(SimulationInterface):
             if self.context == 0:
                 return reward
             if self.context == 1:
-                return reward + np.random.normal(0, 1)
+                return reward + np.random.normal(0, 0.3)
             if self.context == 2:
                 return int((reward - 20) <= 1e-2)
             return reward
