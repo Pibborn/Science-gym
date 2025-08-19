@@ -1,0 +1,31 @@
+
+=== Training PLANE (context=1) ===
+destroy inclined plane'Sim_InclinedPlane' object has no attribute 'inclinedPlane'
+destroy inclined plane'Sim_InclinedPlane' object has no attribute 'ball'
+Training RL agent...
+Evaluating...
+Saved 17397 successful trajectories to results/PLANE_ctx1/successful_states.csv
+Opening results/PLANE_ctx1/successful_states.csv
+===Regressing for force===
+Data sample:
+         mass  gravity     angle      force
+0   18.490295     -8.0  0.664940  341.65897
+1  157.838350     -5.0  0.962899  501.60617
+2  164.571580     -5.0  0.292042  337.11835
+3   39.917744     -6.0  0.513655  343.99124
+4   23.821188     -6.0  0.835388  341.28296
+Equation: mass, Score: 243664.45915366762, Equality: False
+Equation: 398.401100000000, Score: 573922.6324269628, Equality: False
+Equation: mass + 305.24338, Score: 592231.9029384892, Equality: False
+Equation: angle*mass + 344.37082, Score: 592511.3927089385, Equality: False
+Equation: angle*(-gravity + mass) + 340.2349, Score: 593106.178966862, Equality: False
+Expected result: gravity*mass*sin(angle)
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Complexity  Loss       Score      Equation
+1           9.664e+04  1.594e+01  y = mass
+3           4.431e+03  1.541e+00  y = 398.4
+5           3.471e+03  1.220e-01  y = mass - -305.24
+7           1.133e+03  5.598e-01  y = (angle * mass) - -344.37
+9           1.042e+03  4.182e-02  y = (angle * (mass - gravity)) - -340.23
+───────────────────────────────────────────────────────────────────────────────────────────────────
+  - outputs/20250819_151655_mEutpA/hall_of_fame.csv
